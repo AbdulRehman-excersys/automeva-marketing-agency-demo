@@ -45,8 +45,8 @@ export function Welcome() {
               Every client, from signature to sign-off
             </Primitive.Title>
             <Primitive.Description className="mt-3 max-w-lg text-sm text-white/70">
-              See how a marketing agency could run onboarding, delivery, reporting and client
-              approval in one place.
+              See how a marketing agency could run onboarding, delivery, reporting, client approval
+              and billing in one place.
             </Primitive.Description>
             <ol
               aria-label="The client journey"

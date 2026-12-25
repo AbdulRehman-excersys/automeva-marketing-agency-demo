@@ -54,17 +54,25 @@ const GROUPS = [
 
 export const NAV_ITEMS = GROUPS.flatMap((group) => group.items);
 
+/** A megaphone: the mark for a marketing agency. Keep `app/icon.svg` in step with it. */
 export function Logo({ className }: { className?: string }) {
   return (
     <svg aria-hidden viewBox="0 0 28 28" className={cn("size-7 shrink-0", className)}>
       <rect width="28" height="28" rx="7" fill="#0d6b58" />
+      <path d="M6 11.5h4.5L18 7v14l-7.5-4.5H6z" fill="#fff" stroke="#fff" strokeLinejoin="round" />
       <path
-        d="M7 20 14 7l7 13M10.5 15.5h7"
+        d="M9 17v3.5h2.5V17"
         fill="none"
         stroke="#fff"
-        strokeWidth="2.4"
-        strokeLinecap="round"
+        strokeWidth="1.8"
         strokeLinejoin="round"
+      />
+      <path
+        d="M21 11a4.2 4.2 0 0 1 0 6"
+        fill="none"
+        stroke="#6ee7b7"
+        strokeWidth="1.8"
+        strokeLinecap="round"
       />
     </svg>
   );

@@ -85,7 +85,15 @@ export function AppShell({ children }: { children: ReactNode }) {
         <PresenterBar />
       </div>
       <Welcome />
-      <Toaster position="top-center" offset={64} richColors closeButton />
+      {/* Bottom-left keeps messages off page headings and primary buttons, above the guide bar. */}
+      <Toaster
+        position="bottom-left"
+        offset={{ bottom: touring ? 72 : 16, left: 16 }}
+        mobileOffset={{ bottom: touring ? 72 : 16 }}
+        duration={3000}
+        richColors
+        closeButton
+      />
     </>
   );
 }

@@ -107,7 +107,8 @@ All five priorities above were implemented. Decisions worth knowing:
 - Light theme only.
 - Not checked in Safari, Firefox, on physical devices or with a screen reader.
 - Animation smoothness was not measured on low-powered hardware.
-- Toasts appear at the top centre and briefly cover the page heading.
+- Toasts appear at the bottom left for three seconds; on phones they can briefly cover a
+  footer button.
 
 ## Guided demo fix (26 December 2026)
 
