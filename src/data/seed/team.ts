@@ -1,0 +1,60 @@
+import type { TeamMember } from "@/domain/types";
+
+export const team: TeamMember[] = [
+  {
+    id: "tm_maya",
+    name: "Maya Okafor",
+    role: "Founder",
+    email: "maya@northlight.example",
+    status: "Available",
+    capacity: 5,
+  },
+  {
+    id: "tm_daniel",
+    name: "Daniel Reyes",
+    role: "Operations Manager",
+    email: "daniel@northlight.example",
+    status: "Available",
+    capacity: 7,
+  },
+  {
+    id: "tm_priya",
+    name: "Priya Nair",
+    role: "Senior Account Manager",
+    email: "priya@northlight.example",
+    status: "Busy",
+    capacity: 7,
+  },
+  {
+    id: "tm_tom",
+    name: "Tom Whitfield",
+    role: "Campaign Manager",
+    email: "tom@northlight.example",
+    status: "Available",
+    capacity: 8,
+  },
+  {
+    id: "tm_lena",
+    name: "Lena Fischer",
+    role: "SEO Lead",
+    email: "lena@northlight.example",
+    status: "Available",
+    capacity: 6,
+  },
+  {
+    id: "tm_omar",
+    name: "Omar Haddad",
+    role: "Paid Media Specialist",
+    email: "omar@northlight.example",
+    status: "Busy",
+    capacity: 7,
+  },
+  {
+    id: "tm_sofia",
+    name: "Sofia Marin",
+    role: "Creative Lead",
+    email: "sofia@northlight.example",
+    status: "On leave",
+    capacity: 6,
+  },
+];
